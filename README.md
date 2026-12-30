@@ -7,6 +7,7 @@ Recipe pages served by GitHub Pages so the Crouton app can import them from a li
 - `/<slug>/index.html` — one recipe per folder. Each page has a `<script type="application/ld+json">` schema.org `Recipe` block (what Crouton reads) plus readable ingredients and steps.
 - `/index.html` — a plain list linking each recipe folder.
 - `.nojekyll` — serve files as-is.
+- `.github/workflows/pages.yml` — publishes the site on each push to `main`, or by hand from the Actions tab (Deploy recipe pages > Run workflow). Pages source must be set to **GitHub Actions**.
 
 Live address of a recipe: `https://josmiranda5454.github.io/crouton-recipes/<slug>/`
 
